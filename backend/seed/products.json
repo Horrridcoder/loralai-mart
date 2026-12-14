@@ -1,0 +1,424 @@
+[
+ {
+  "id": "gl-exosome-hair-serum",
+  "name": "Exosome Anti Hair Fall & Hair Growth Serum",
+  "brand": "GL Cosmetics",
+  "category": "hair",
+  "size": "30 ml",
+  "mrp": 2490,
+  "price": 1610,
+  "description": "Scalp serum with 20 million exosomes per ml. Made for hair fall and thinning hair: apply to the scalp daily and massage in. Lightweight, non-greasy.",
+  "images": [
+   "uploads/gl-exosome-hair-serum-1.webp",
+   "uploads/gl-exosome-hair-serum-2.webp",
+   "uploads/gl-exosome-hair-serum-3.webp",
+   "uploads/gl-exosome-hair-serum-4.webp",
+   "uploads/gl-exosome-hair-serum-5.webp",
+   "uploads/gl-exosome-hair-serum-6.webp",
+   "uploads/gl-exosome-hair-serum-7.webp"
+  ],
+  "inStock": true,
+  "featured": true,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 0
+ },
+ {
+  "id": "gl-vitamin-c-serum",
+  "name": "Vitamin C Serum",
+  "brand": "GL Cosmetics",
+  "category": "skin",
+  "size": "30 ml",
+  "mrp": 1650,
+  "price": 1070,
+  "description": "10% Vitamin C with hyaluronic acid. For dull skin and uneven tone: use a few drops after cleansing, then moisturise.",
+  "images": [
+   "uploads/gl-vitamin-c-serum-1.webp",
+   "uploads/gl-vitamin-c-serum-2.webp",
+   "uploads/gl-vitamin-c-serum-3.webp"
+  ],
+  "inStock": true,
+  "featured": true,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 1
+ },
+ {
+  "id": "gl-anti-acne-serum",
+  "name": "Anti Acne Serum",
+  "brand": "GL Cosmetics",
+  "category": "skin",
+  "size": "30 ml",
+  "mrp": 1450,
+  "price": 940,
+  "description": "Skin serum for oily, breakout-prone skin. Targets blemishes, visible pores and excess oil.",
+  "images": [
+   "uploads/gl-anti-acne-serum-1.webp",
+   "uploads/gl-anti-acne-serum-2.webp"
+  ],
+  "inStock": true,
+  "featured": false,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 2
+ },
+ {
+  "id": "gl-niacinamide-zinc-serum",
+  "name": "Niacinamide 10% + Zinc 1% Serum",
+  "brand": "GL Cosmetics",
+  "category": "skin",
+  "size": "30 ml",
+  "mrp": 1550,
+  "price": 1000,
+  "description": "Oil control and pore refining serum for oily and combination skin. Use morning or night on clean skin.",
+  "images": [
+   "uploads/gl-niacinamide-zinc-serum-1.webp",
+   "uploads/gl-niacinamide-zinc-serum-2.webp",
+   "uploads/gl-niacinamide-zinc-serum-3.webp"
+  ],
+  "inStock": true,
+  "featured": true,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 3
+ },
+ {
+  "id": "gl-hyaluronic-acid-serum",
+  "name": "Hyaluronic Acid Serum",
+  "brand": "GL Cosmetics",
+  "category": "skin",
+  "size": "30 ml",
+  "mrp": 1750,
+  "price": 1135,
+  "description": "2% hyaluronic acid with vitamin B5 for dry, tight or dehydrated skin. Hydrates and plumps.",
+  "images": [
+   "uploads/gl-hyaluronic-acid-serum-1.webp",
+   "uploads/gl-hyaluronic-acid-serum-2.webp"
+  ],
+  "inStock": true,
+  "featured": false,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 4
+ },
+ {
+  "id": "glorious-get-rid-hair",
+  "name": "Get-Rid Hair Inhibitor Serum",
+  "brand": "Glorious",
+  "category": "skin",
+  "size": "30 ml",
+  "mrp": null,
+  "price": null,
+  "description": "Natural hair inhibitor serum to reduce unwanted hair density over time and leave skin smooth.",
+  "images": [
+   "uploads/glorious-get-rid-hair-1.webp"
+  ],
+  "inStock": true,
+  "featured": false,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 5
+ },
+ {
+  "id": "dk-1000-chewable",
+  "name": "DK-1000 Chewable Tablets",
+  "brand": "Intarcia Life Sciences",
+  "category": "vitamins",
+  "size": "30 tablets",
+  "mrp": 860,
+  "price": 700,
+  "description": "Calcium 1000 mg + Vitamin D3 600 IU + Vitamin K2 90 mcg in each tablet. Sugar free, orange flavour. For strong bones and better calcium absorption.",
+  "images": [
+   "uploads/dk-1000-chewable-1.webp"
+  ],
+  "inStock": true,
+  "featured": true,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 6
+ },
+ {
+  "id": "more-d3-softgel",
+  "name": "More-D3 Softgel",
+  "brand": "Intarcia Life Sciences",
+  "category": "vitamins",
+  "size": "1 softgel",
+  "mrp": 370,
+  "price": 220,
+  "description": "Vitamin D3 200,000 IU with Mecobalamin (Vitamin B12) 100 mcg. Take as directed by your physician.",
+  "images": [
+   "uploads/more-d3-softgel-1.webp"
+  ],
+  "inStock": true,
+  "featured": true,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 7
+ },
+ {
+  "id": "colisan-syrup",
+  "name": "Colisan Syrup",
+  "brand": "Intarcia Life Sciences",
+  "category": "baby",
+  "size": "120 ml",
+  "mrp": 465,
+  "price": 335,
+  "description": "Herbal syrup for babies, suitable from birth onwards.",
+  "images": [
+   "uploads/colisan-syrup-1.webp"
+  ],
+  "inStock": true,
+  "featured": false,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 8
+ },
+ {
+  "id": "lactis-probiotic-drops",
+  "name": "Lactis Probiotic Drops",
+  "brand": "Lactis",
+  "category": "baby",
+  "size": "5 ml",
+  "mrp": 1450,
+  "price": 1000,
+  "description": "Probiotic drops with Lactobacillus reuteri Protectis. Shake well before use.",
+  "images": [
+   "uploads/lactis-probiotic-drops-1.webp"
+  ],
+  "inStock": true,
+  "featured": false,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 9
+ },
+ {
+  "id": "biotis-probiotic-drops",
+  "name": "Biotis Probiotic Drops + Vitamin D",
+  "brand": "Intarcia Life Sciences",
+  "category": "baby",
+  "size": "10 ml",
+  "mrp": 640,
+  "price": 640,
+  "description": "Probiotic drops with vitamin D, for colic and digestive discomfort.",
+  "images": [
+   "uploads/biotis-probiotic-drops-1.webp"
+  ],
+  "inStock": true,
+  "featured": false,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 10
+ },
+ {
+  "id": "selco-radiant",
+  "name": "Radiant Skin, Hair & Nails Support",
+  "brand": "Selco",
+  "category": "vitamins",
+  "size": "60 tablets",
+  "mrp": 1600,
+  "price": 1200,
+  "description": "Biotin 2.5 mg, silicon 15 mg, vitamins A, C, D3 and E with zinc in each tablet. For healthy skin, stronger hair and nails.",
+  "images": [
+   "uploads/selco-radiant-1.webp",
+   "uploads/selco-radiant-2.webp"
+  ],
+  "inStock": true,
+  "featured": true,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 11
+ },
+ {
+  "id": "selco-glutared",
+  "name": "Glutared Whitening Boost",
+  "brand": "Selco",
+  "category": "vitamins",
+  "size": "30 capsules",
+  "mrp": 4000,
+  "price": 2500,
+  "description": "Reduced glutathione 500 mg + sodium ascorbate 75 mg. For brighter, even-toned skin and fewer dark spots.",
+  "images": [
+   "uploads/selco-glutared-1.webp",
+   "uploads/selco-glutared-2.webp"
+  ],
+  "inStock": true,
+  "featured": true,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 12
+ },
+ {
+  "id": "nutrinova-collamed-collagen",
+  "name": "Collamed Collagen",
+  "brand": "Nutrinova",
+  "category": "vitamins",
+  "size": "30 tablets",
+  "mrp": 1500,
+  "price": 1100,
+  "description": "Marine collagen with biotin and vitamin C. For skin, hair, nails and joints. One tablet daily, 30 minutes before a meal.",
+  "images": [
+   "uploads/nutrinova-collamed-collagen-1.webp"
+  ],
+  "inStock": true,
+  "featured": false,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 13
+ },
+ {
+  "id": "mg-med-magnesium-glycinate",
+  "name": "Mg-Med Magnesium Glycinate",
+  "brand": "Nutrinova",
+  "category": "vitamins",
+  "size": "30 tablets",
+  "mrp": 1500,
+  "price": 1100,
+  "description": "Magnesium glycinate for sleep support, stress relief and muscle function.",
+  "images": [
+   "uploads/mg-med-magnesium-glycinate-1.webp"
+  ],
+  "inStock": true,
+  "featured": false,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 14
+ },
+ {
+  "id": "analga-lotion",
+  "name": "Analga Super Analgesic Lotion",
+  "brand": "Selco",
+  "category": "pain",
+  "size": "60 ml",
+  "mrp": 598,
+  "price": 400,
+  "description": "Wintergreen oil, turpentine oil, menthol and camphor. Rub on for backache, joint pain, sprains and muscle pain.",
+  "images": [
+   "uploads/analga-lotion-1.webp",
+   "uploads/analga-lotion-2.webp",
+   "uploads/analga-lotion-3.webp"
+  ],
+  "inStock": true,
+  "featured": true,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 15
+ },
+ {
+  "id": "artholyn-spray",
+  "name": "Artholyn Spray",
+  "brand": "Artholyn",
+  "category": "pain",
+  "size": "",
+  "mrp": 550,
+  "price": 420,
+  "description": "Pain relief spray.",
+  "images": [],
+  "inStock": true,
+  "featured": false,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 16
+ },
+ {
+  "id": "resilk-anti-acne-soap",
+  "name": "ReSilk Anti-Acne Soap",
+  "brand": "ReSilk",
+  "category": "personal",
+  "size": "100 g",
+  "mrp": 450,
+  "price": 300,
+  "description": "Salicylic acid + aloe vera. Dermatologist approved soap that fights acne and controls oil.",
+  "images": [
+   "uploads/resilk-anti-acne-soap-1.webp"
+  ],
+  "inStock": true,
+  "featured": false,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 17
+ },
+ {
+  "id": "resilk-coal-tar-soap",
+  "name": "ReSilk Coal Tar Soap",
+  "brand": "ReSilk",
+  "category": "personal",
+  "size": "100 g",
+  "mrp": 500,
+  "price": 300,
+  "description": "Coal tar + salicylic acid. Deep cleansing for oily skin, soothes irritated skin.",
+  "images": [
+   "uploads/resilk-coal-tar-soap-1.webp"
+  ],
+  "inStock": true,
+  "featured": false,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 18
+ },
+ {
+  "id": "resilk-moisturizing-soap",
+  "name": "ReSilk Moisturizing Soap",
+  "brand": "ReSilk",
+  "category": "personal",
+  "size": "100 g",
+  "mrp": 350,
+  "price": 200,
+  "description": "Lactic acid, aloe vera and vitamin E for soft, smooth skin. Prevents dryness.",
+  "images": [
+   "uploads/resilk-moisturizing-soap-1.webp"
+  ],
+  "inStock": true,
+  "featured": false,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 19
+ },
+ {
+  "id": "resilk-whitening-soap",
+  "name": "ReSilk Whitening Soap",
+  "brand": "ReSilk",
+  "category": "personal",
+  "size": "100 g",
+  "mrp": null,
+  "price": null,
+  "description": "Glutathione, kojic acid and alpha arbutin. Helps even skin tone and reduce dark spots.",
+  "images": [
+   "uploads/resilk-whitening-soap-1.webp"
+  ],
+  "inStock": true,
+  "featured": false,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 20
+ },
+ {
+  "id": "everwell-onion-shampoo",
+  "name": "Everwell Onion Shampoo",
+  "brand": "Everwell Naturals",
+  "category": "hair",
+  "size": "200 ml",
+  "mrp": null,
+  "price": null,
+  "description": "Red onion extract shampoo for hair fall control. For men and women, all hair types.",
+  "images": [
+   "uploads/everwell-onion-shampoo-1.webp"
+  ],
+  "inStock": true,
+  "featured": false,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 21
+ },
+ {
+  "id": "everwell-anti-dandruff-shampoo",
+  "name": "Everwell Anti-Dandruff + Hairfall Shampoo",
+  "brand": "Everwell Naturals",
+  "category": "hair",
+  "size": "200 ml",
+  "mrp": null,
+  "price": null,
+  "description": "Clears dandruff, controls hair fall and soothes an itchy scalp.",
+  "images": [
+   "uploads/everwell-anti-dandruff-shampoo-1.webp"
+  ],
+  "inStock": true,
+  "featured": false,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 22
+ },
+ {
+  "id": "everwell-biotin-shampoo",
+  "name": "Everwell Thick & Full Biotin Shampoo",
+  "brand": "Everwell Naturals",
+  "category": "hair",
+  "size": "200 ml",
+  "mrp": null,
+  "price": null,
+  "description": "Biotin (vitamin B7) shampoo that strengthens weak, thinning hair. For daily use by men and women.",
+  "images": [
+   "uploads/everwell-biotin-shampoo-1.webp"
+  ],
+  "inStock": true,
+  "featured": false,
+  "createdAt": "2026-12-12T00:00:00.000Z",
+  "order": 23
+ }
+]

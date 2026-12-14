@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+{{head}}
+<meta name="theme-color" content="#0B4F3C">
+<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..600&family=Funnel+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@600&display=swap&text={{urduFontText}}">
+<link rel="stylesheet" href="/assets/tokens.css?v=7">
+<link rel="stylesheet" href="/assets/style.css?v=8">
+<script src="/assets/render.js?v=7" defer></script>
+<script src="/assets/app.js?v=7" defer></script>
+<script src="/assets/light.js?v=7" defer></script>
+</head>
+<body>
+<a class="skip" href="#shop">Skip to products</a>
+
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="/">
+      <img src="/assets/mark.svg" alt="" width="34" height="34">
+      <span class="brand-en">{{name}}</span>
+      {{brandUrdu}}
+    </a>
+    <form class="search" role="search" action="/#shop" method="get">
+      <label class="sr" for="q">Search products</label>
+      {{icon:search}}
+      <input id="q" name="q" type="search" value="{{q}}" placeholder="Search serum, calcium, soap" autocomplete="off" enterkeyhint="search">
+    </form>
+    <button class="cart-btn" id="openCart" type="button" aria-label="Open cart">
+      {{icon:cart}}<span class="cart-word">Cart</span>
+      <b id="cartCount" class="count" hidden>0</b>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="heroTitle">
+    <canvas class="light" data-water aria-hidden="true"></canvas>
+    <div class="hero-in">
+      <div class="hero-copy">
+        <h1 id="heroTitle">Vitamins, skin care and medicines, below MRP.</h1>
+        <p>Pick what you need and send the order on WhatsApp. We confirm stock and delivery with you.</p>
+        <div class="hero-cta">
+          <a class="btn btn-sticker" href="#shop">Shop products</a>
+          <a class="btn btn-ghost" href="{{waHello}}" target="_blank" rel="noopener">{{icon:whatsapp}}<span><span class="cta-long">Chat on </span>WhatsApp</span></a>
+        </div>
+      </div>
+      <div class="hero-shelf" aria-hidden="true">
+        {{shelf}}
+        {{bigTag}}
+      </div>
+    </div>
+  </section>
+
+  <section id="shop" class="shop" aria-labelledby="shopTitle">
+    <nav class="cats" aria-label="Categories">
+      <div class="cats-in" id="cats">{{cats}}</div>
+    </nav>
+    <div class="shop-in">
+      <div class="shop-bar">
+        <h2 id="shopTitle"><span id="listTitle">{{listTitle}}</span> <span class="result-count" id="resultCount">{{count}}</span></h2>
+        <label class="sort">
+          <span>Sort</span>
+          <select id="sort">
+            <option value="featured">Recommended</option>
+            <option value="discount">Biggest discount</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+          </select>
+        </label>
+      </div>
+      <p class="sr" id="status" aria-live="polite"></p>
+      <ul class="grid" id="grid">{{grid}}</ul>
+      <div class="empty" id="empty" {{emptyHidden}}>
+        <h3>Nothing on the shelf matches “<span id="emptyQ">{{emptyQ}}</span>”.</h3>
+        <p>We may still have it in the shop. Ask on WhatsApp and we will check.</p>
+        <div class="empty-act">
+          <a class="btn btn-green" id="emptyWa" href="{{waAsk}}" target="_blank" rel="noopener">{{icon:whatsapp}}Ask on WhatsApp</a>
+          <a class="btn btn-line" id="clearSearch" href="/#shop">Show all products</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" aria-labelledby="howTitle">
+    <div class="how-in">
+      <h2 id="howTitle">How ordering works</h2>
+      <ol>
+        <li><b>Add to cart</b><span>Choose products and quantity. Each sticker shows our price next to the MRP.</span></li>
+        <li><b>Send on WhatsApp</b><span>Enter your name and address. Your order opens in WhatsApp, ready to send.</span></li>
+        <li><b>We confirm</b><span>{{deliveryNote}}{{paymentNote}}</span></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      <p class="foot-name">{{name}} {{footUrdu}}</p>
+      {{footInfo}}
+    </div>
+    <ul class="foot-contact">
+      <li><a href="{{waHello}}" target="_blank" rel="noopener">WhatsApp <span class="nowrap">{{whatsappDisplay}}</span></a></li>
+      <li><a href="tel:+{{whatsapp}}">Call <span class="nowrap">{{whatsappDisplay}}</span></a></li>
+      {{emailItem}}
+    </ul>
+  </div>
+</footer>
+
+<div class="cartbar" id="cartBar" hidden>
+  <button class="cartbar-btn" type="button" data-opencart>
+    <span class="cartbar-sum"><b id="cartBarTotal"></b><span id="cartBarN"></span></span>
+    <span class="cartbar-go">View cart</span>
+  </button>
+</div>
+
+<dialog class="sheet product-sheet" id="productSheet" aria-labelledby="pdName">
+  <button class="x" type="button" data-close aria-label="Close">{{icon:close}}</button>
+  <div class="pd">
+    <div class="pd-media">
+      <div class="pd-main" id="pdMain"></div>
+      <div class="pd-thumbs" id="pdThumbs"></div>
+    </div>
+    <div class="pd-info">
+      <p class="pd-brand" id="pdBrand"></p>
+      <h2 id="pdName"></h2>
+      <p class="pd-size" id="pdSize"></p>
+      <div class="pd-tag" id="pdTag"></div>
+      <p class="pd-desc" id="pdDesc"></p>
+      <div class="pd-share">
+        <a class="link-btn" id="pdWaShare" href="#" target="_blank" rel="noopener">{{icon:whatsapp}}Send to a friend</a>
+        <button class="link-btn" type="button" id="pdCopy">{{icon:link}}Copy link</button>
+      </div>
+      <div class="pd-buy" id="pdBuy"></div>
+    </div>
+  </div>
+  <section class="pd-more" id="pdMore" aria-labelledby="pdMoreTitle" hidden>
+    <h3 id="pdMoreTitle"></h3>
+    <ul class="pd-more-list" id="pdMoreList"></ul>
+  </section>
+</dialog>
+
+<dialog class="sheet cart-sheet" id="cartSheet" aria-labelledby="cartTitle">
+  <div class="cart-head">
+    <h2 id="cartTitle">Your cart</h2>
+    <button class="x" type="button" data-close aria-label="Close cart">{{icon:close}}</button>
+  </div>
+  <div class="cart-body" id="cartBody"></div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<noscript><p class="noscript">Turn on JavaScript to use the cart. You can still order: message us on WhatsApp at <span class="nowrap">{{whatsappDisplay}}</span>.</p></noscript>
+<script id="lm-data" type="application/json">{{data}}</script>
+</body>
+</html>

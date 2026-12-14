@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Loralai Mart admin</title>
+<meta name="theme-color" content="#0B4F3C">
+<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..600&family=Funnel+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="/assets/tokens.css?v=7">
+<link rel="stylesheet" href="/assets/style.css?v=8">
+<link rel="stylesheet" href="/assets/admin.css?v=8">
+<script src="/assets/render.js?v=7" defer></script>
+<script src="/assets/admin.js?v=7" defer></script>
+</head>
+<body class="admin">
+
+<section class="login" id="login" hidden>
+  <form class="login-card" id="loginForm" novalidate>
+    <img src="/assets/mark.svg" alt="" width="48" height="48">
+    <h1><span class="shop-name">Loralai Mart</span> admin</h1>
+    <p>Log in to add products, change prices and see orders.</p>
+    <label class="field"><span>Password</span>
+      <span class="pw"><input type="password" name="password" id="loginPw" autocomplete="current-password" required>
+      <button class="pw-toggle" type="button" data-pw="loginPw" aria-pressed="false">Show</button></span>
+    </label>
+    <p class="err" id="loginErr" role="alert" hidden></p>
+    <button class="btn btn-green" type="submit">Log in</button>
+    <p class="muted small" id="loginOff" hidden>The admin is switched off because no password is set yet. The person who runs the website must start it once with ADMIN_PASSWORD set (see README).</p>
+  </form>
+</section>
+
+<div id="app" hidden>
+  <header class="a-top">
+    <div class="a-top-in">
+      <a class="brand" href="/" target="_blank" rel="noopener">
+        <img src="/assets/mark.svg" alt="" width="34" height="34">
+        <span class="brand-en shop-name">Loralai Mart</span>
+        <span class="sr">(opens the shop in a new tab)</span>
+      </a>
+      <nav class="a-tabs" aria-label="Admin sections">
+        <button type="button" data-tab="products" aria-current="page">Products</button>
+        <button type="button" data-tab="orders">Orders <b class="count" id="newOrders" hidden></b></button>
+        <button type="button" data-tab="settings">Shop details</button>
+      </nav>
+      <button class="link-btn a-logout" type="button" id="logout">Log out</button>
+    </div>
+  </header>
+
+  <main class="a-main">
+    <!-- Products -->
+    <section data-panel="products" aria-labelledby="pTitle">
+      <div class="a-bar">
+        <h1 id="pTitle">Products <span class="muted" id="pCount"></span></h1>
+        <input class="a-search" id="pSearch" type="search" placeholder="Find a product" aria-label="Find a product">
+        <button class="btn btn-sticker" type="button" id="addProduct"></button>
+      </div>
+      <p class="muted a-help">Changes show in the shop straight away. The order here is the order in the shop.</p>
+      <ul class="p-list" id="pList"></ul>
+    </section>
+
+    <!-- Orders -->
+    <section data-panel="orders" aria-labelledby="oTitle" hidden>
+      <div class="a-bar">
+        <h1 id="oTitle">Orders</h1>
+        <a class="btn btn-line" id="ordersCsv" href="/api/admin/orders.csv" download></a>
+      </div>
+      <p class="muted a-help">Every order a customer prepares on the site shows here, even if they did not press send in WhatsApp. Message or call them to confirm. This page checks for new orders every minute.</p>
+      <ul class="o-list" id="oList"></ul>
+    </section>
+
+    <!-- Settings -->
+    <section data-panel="settings" aria-labelledby="sTitle" hidden>
+      <div class="a-bar"><h1 id="sTitle">Shop details</h1></div>
+      <form class="s-form" id="sForm" novalidate>
+        <div class="s-grid">
+          <label class="field"><span>Shop name</span><input name="name" required maxlength="60"></label>
+          <label class="field"><span>Shop name in Urdu</span><input name="nameUrdu" dir="rtl" lang="ur" maxlength="60"></label>
+          <label class="field"><span>WhatsApp number for orders</span><input name="whatsapp" inputmode="tel" required><small class="muted">Write it like 03355595811. Orders are sent here and it is shown on the site.</small></label>
+          <label class="field"><span>Email</span><input name="email" type="email" maxlength="100"></label>
+          <label class="field"><span>Shop address</span><input name="address" maxlength="200" placeholder="e.g. Main Bazaar, near ..."><small class="muted">Shown at the bottom of the shop. Leave empty to hide.</small></label>
+          <label class="field"><span>City</span><input name="city" maxlength="100"></label>
+          <label class="field"><span>Opening hours</span><input name="hours" maxlength="100" placeholder="e.g. Open every day, 9 am to 10 pm"></label>
+          <label class="field"><span>How customers pay</span><input name="payment" maxlength="200" placeholder="e.g. Pay cash when your order arrives."><small class="muted">Shown in the cart. Leave empty to hide.</small></label>
+        </div>
+        <label class="field"><span>Delivery note</span><textarea name="deliveryNote" rows="2" maxlength="400"></textarea><small class="muted">Shown under “How ordering works”, step 3.</small></label>
+        <fieldset class="cats-edit">
+          <legend>Categories</legend>
+          <p class="muted">Rename a category or add a new one. A category with products in it cannot be removed.</p>
+          <ul id="catList"></ul>
+          <button class="btn btn-line" type="button" id="addCat"></button>
+        </fieldset>
+        <div class="s-save">
+          <p class="err" id="sErr" role="alert" hidden></p>
+          <button class="btn btn-green" type="submit">Save shop details</button>
+        </div>
+      </form>
+
+      <form class="s-form pw-form" id="pwForm" novalidate>
+        <h2>Change admin password</h2>
+        <p class="muted">Changing it logs out every other phone or computer.</p>
+        <div class="s-grid">
+          <label class="field"><span>Current password</span><span class="pw"><input type="password" name="current" id="pwCur" autocomplete="current-password" required><button class="pw-toggle" type="button" data-pw="pwCur" aria-pressed="false">Show</button></span></label>
+          <label class="field"><span>New password</span><span class="pw"><input type="password" name="next" id="pwNew" autocomplete="new-password" minlength="8" required><button class="pw-toggle" type="button" data-pw="pwNew" aria-pressed="false">Show</button></span><small class="muted">At least 8 characters.</small></label>
+        </div>
+        <p class="err" id="pwErr" role="alert" hidden></p>
+        <button class="btn btn-line" type="submit">Change password</button>
+      </form>
+    </section>
+  </main>
+</div>
+
+<!-- Product form -->
+<dialog class="sheet edit-sheet" id="editSheet" aria-labelledby="editTitle">
+  <form id="pForm" novalidate>
+    <div class="cart-head">
+      <h2 id="editTitle">Add product</h2>
+      <button class="x" type="button" data-close aria-label="Close"></button>
+    </div>
+    <div class="edit-body" id="editBody">
+      <label class="field"><span>Product name</span><input name="name" required maxlength="120" placeholder="e.g. Vitamin C Serum"></label>
+      <div class="two">
+        <label class="field"><span>Brand or company</span><input name="brand" maxlength="80" placeholder="e.g. GL Cosmetics"></label>
+        <label class="field"><span>Size or pack</span><input name="size" maxlength="40" placeholder="e.g. 30 ml, 60 tablets"></label>
+      </div>
+      <label class="field"><span>Category</span><select name="category" id="catSelect"></select></label>
+      <div class="two">
+        <label class="field"><span>MRP (printed price)</span><span class="rs"><input name="mrp" inputmode="numeric" placeholder="e.g. 2490"></span></label>
+        <label class="field"><span>Your price</span><span class="rs"><input name="price" inputmode="numeric" placeholder="e.g. 1610"></span></label>
+      </div>
+      <p class="off-preview" id="offPreview" aria-live="polite"></p>
+      <label class="field"><span>Description</span><textarea name="description" rows="4" maxlength="2000" placeholder="What it is, what is inside, how to use it"></textarea></label>
+
+      <div class="field">
+        <span id="photosLabel">Photos</span>
+        <ul class="photos" id="photos" aria-labelledby="photosLabel"></ul>
+        <label class="btn btn-line upload">
+          <input type="file" accept="image/*" multiple id="fileIn">
+          <span id="addPhotosLabel"></span>
+        </label>
+        <small class="muted">Main photo: a clear picture of the box or bottle on a plain background. It is the one shown in the shop.</small>
+      </div>
+
+      <label class="check"><input type="checkbox" name="inStock" checked> In stock</label>
+      <label class="check"><input type="checkbox" name="featured"> Show near the top of the shop</label>
+    </div>
+    <div class="edit-foot">
+      <p class="err" id="pErr" role="alert" hidden></p>
+      <div class="edit-actions">
+        <button class="link-btn danger" type="button" id="delProduct" hidden>Delete</button>
+        <button class="link-btn" type="button" id="dupProduct" hidden>Make a copy</button>
+        <button class="btn btn-green" type="submit" id="saveProduct">Save product</button>
+      </div>
+    </div>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden><span id="toastText"></span><button class="toast-undo" type="button" id="toastUndo" hidden>Undo</button></div>
+</body>
+</html>

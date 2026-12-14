@@ -1,0 +1,38 @@
+{
+ "name": "Loralai Mart",
+ "nameUrdu": "لورالائی مارٹ",
+ "whatsapp": "923355595811",
+ "whatsappDisplay": "0335 5595811",
+ "email": "hanzalahuny555@gmail.com",
+ "city": "Loralai, Balochistan",
+ "address": "",
+ "hours": "",
+ "payment": "",
+ "deliveryNote": "We reply on WhatsApp to confirm stock, delivery charges and time.",
+ "categories": [
+  {
+   "id": "vitamins",
+   "name": "Vitamins & supplements"
+  },
+  {
+   "id": "skin",
+   "name": "Skin care"
+  },
+  {
+   "id": "hair",
+   "name": "Hair care"
+  },
+  {
+   "id": "personal",
+   "name": "Soaps & personal care"
+  },
+  {
+   "id": "baby",
+   "name": "Baby care"
+  },
+  {
+   "id": "pain",
+   "name": "Pain relief"
+  }
+ ]
+}
